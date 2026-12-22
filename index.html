@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sneha Bhut portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Sneha Bhut, a senior WordPress and PHP developer. One scrolling page with a code-editor style intro, services, selected client websites, an API section with an animated payment flow and PHP code samples, AI-assisted workflow, experience, skills and contact. Editorial look with a blue accent, light and dark themes, scroll and hover effects. Also known as a developer resume site or CV website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Sneha Bhut, back to top"><i>SB</i><span>Sneha Bhut</span></a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#apis">APIs</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow rise">Senior WordPress &amp; PHP developer · Ahmedabad, India</p>
+      <h1 class="rise d1">Custom WordPress, built in <span class="mark">clean PHP.</span></h1>
+      <p class="lead rise d2">I design the backend behind fast, secure sites: custom themes and plugins, WooCommerce stores, payment gateways and API integrations. 4+ years, from first requirement to maintenance.</p>
+      <div class="cta rise d3">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn ghost" href="#apis">API mastery</a>
+        <a class="btn ghost" href="resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+    <div class="tilt rise d4">
+      <div class="code" id="herocard" role="img" aria-label="A PHP file that lists Sneha Bhut's role, experience, location and tools">
+        <div class="code-top"><b>functions.php</b><span>PHP</span></div>
+        <pre>
+<span class="ln c" style="--i:0">&lt;?php</span>
+<span class="ln c" style="--i:1">/** Profile: Sneha Bhut */</span>
+<span class="ln" style="--i:2"> </span>
+<span class="ln" style="--i:3"><span class="f">add_action</span>( <span class="s">'init'</span>, <span class="s">'sneha_bhut_profile'</span> );</span>
+<span class="ln" style="--i:4"> </span>
+<span class="ln" style="--i:5"><span class="k">function</span> <span class="f">sneha_bhut_profile</span>() {</span>
+<span class="ln" style="--i:6">    <span class="k">return</span> [</span>
+<span class="ln" style="--i:7">        <span class="s">'role'</span>       =&gt; <span class="s">'Senior WordPress &amp; PHP Developer'</span>,</span>
+<span class="ln" style="--i:8">        <span class="s">'experience'</span> =&gt; <span class="s">'4+ years'</span>,</span>
+<span class="ln" style="--i:9">        <span class="s">'location'</span>   =&gt; <span class="s">'Ahmedabad, India'</span>,</span>
+<span class="ln" style="--i:10">        <span class="s">'builds'</span>     =&gt; [ <span class="s">'themes'</span>, <span class="s">'plugins'</span>, <span class="s">'WooCommerce'</span> ],</span>
+<span class="ln" style="--i:11">        <span class="s">'integrates'</span> =&gt; [ <span class="s">'Razorpay'</span>, <span class="s">'REST APIs'</span>, <span class="s">'CRMs'</span> ],</span>
+<span class="ln" style="--i:12">        <span class="s">'ai_tools'</span>   =&gt; [ <span class="s">'Claude Code'</span>, <span class="s">'Antigravity'</span>, <span class="s">'OpenCode'</span> ],</span>
+<span class="ln" style="--i:13">    ];</span>
+<span class="ln" style="--i:14">}<span class="caret"></span></span>
+        </pre>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b data-count="4" data-suffix="+">4+</b><span>years in WordPress and PHP</span></div>
+      <div class="stat"><b data-count="7">7</b><span>featured websites below</span></div>
+      <div class="stat"><b data-count="2">2</b><span>companies, both in Ahmedabad</span></div>
+      <div class="stat"><b>BE + MBA</b><span>BE (Computer), Marwadi University. MBA in Information Technology, NMIMS.</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-label="Core stack: WordPress, WooCommerce, PHP, REST API, Razorpay, MySQL, ACF, Webhooks, Elementor, Git">
+  <div class="track" aria-hidden="true">
+    <span>WordPress</span><span>WooCommerce</span><span>PHP</span><span>REST API</span><span>Razorpay</span><span>MySQL</span><span>ACF</span><span>Webhooks</span><span>Elementor</span><span>Git</span>
+    <span>WordPress</span><span>WooCommerce</span><span>PHP</span><span>REST API</span><span>Razorpay</span><span>MySQL</span><span>ACF</span><span>Webhooks</span><span>Elementor</span><span>Git</span>
+  </div>
+</div>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="aboutme reveal">
+      <img class="photo" src="images/profile.jpg" alt="Sneha Bhut" width="400" height="400">
+      <div>
+        <p class="eyebrow">About me</p>
+        <h2>A backend-minded WordPress developer.</h2>
+        <p>I am a senior WordPress and PHP developer with 4+ years of experience building scalable, secure, high-performance web solutions. I turn business requirements into clean, maintainable technical solutions, with a focus on optimization, problem-solving and user-focused digital experiences.</p>
+        <p>I also hold an MBA in Information Technology from NMIMS, Mumbai, and use AI coding tools every day to ship faster without lowering quality.</p>
+        <a class="btn primary" href="resume.pdf" download>Download resume</a>
+      </div>
+    </div>
+    <div class="sec-head reveal">
+      <h2>What I build</h2>
+      <p>Four areas where I do most of my work, each backed by real project delivery.</p>
+    </div>
+    <div class="rows">
+      <div class="row reveal"><span class="n">01</span><h3>Custom themes and plugins</h3><p>Themes, plugins and admin panels written around the project's requirements. Hooks and filters, ACF, custom post types and taxonomies, reusable backend modules.</p></div>
+      <div class="row reveal"><span class="n">02</span><h3>WooCommerce stores</h3><p>Custom checkout, product variations, and tailored product, cart and checkout pages, with AJAX filtering and search that keep large catalogs easy to browse.</p></div>
+      <div class="row reveal"><span class="n">03</span><h3>APIs and payments</h3><p>Razorpay payment gateway, REST API development, third-party CRM and API integrations, webhooks and external data sync that automate the busywork.</p></div>
+      <div class="row reveal"><span class="n">04</span><h3>Speed and security</h3><p>Database and page-speed optimization, bug fixing, ongoing hardening and maintenance. Responsive, SEO-friendly markup that works across browsers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Selected work</h2>
+      <p>Websites I have built or worked on. Each opens the live site in a new tab.</p>
+    </div>
+    <div class="rows work">
+      <a class="reveal" href="https://www.bcbgroup.com/" target="_blank" rel="noopener"><span class="n">01</span><span class="d">bcbgroup.com</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://pintoafrica.svr.fm/" target="_blank" rel="noopener"><span class="n">02</span><span class="d">pintoafrica.svr.fm</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://atscontrols.co.uk/" target="_blank" rel="noopener"><span class="n">03</span><span class="d">atscontrols.co.uk</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://www.cistec.com" target="_blank" rel="noopener"><span class="n">04</span><span class="d">cistec.com</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://stag.torello.com" target="_blank" rel="noopener"><span class="n">05</span><span class="d">stag.torello.com</span><span class="t">Staging site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://jetsimgo.com/" target="_blank" rel="noopener"><span class="n">06</span><span class="d">jetsimgo.com</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+      <a class="reveal" href="https://evolvfurniture.com.au/" target="_blank" rel="noopener"><span class="n">07</span><span class="d">evolvfurniture.com.au</span><span class="t">WordPress site</span><span class="ar" aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="apis">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>API mastery</h2>
+      <p>REST routes, payment gateways, webhooks and CRM sync, built to be secure and easy to debug.</p>
+    </div>
+
+    <p class="eyebrow reveal">A payment flow I build</p>
+    <div class="flow reveal" role="list">
+      <div class="node" role="listitem" style="--i:0"><span class="no">01</span><b>Checkout</b><p>WooCommerce creates the order.</p></div>
+      <div class="node" role="listitem" style="--i:1"><span class="no">02</span><b>Custom endpoint</b><p>A REST route validates and sanitizes input.</p></div>
+      <div class="node" role="listitem" style="--i:2"><span class="no">03</span><b>Razorpay</b><p>The payment is created and captured.</p></div>
+      <div class="node" role="listitem" style="--i:3"><span class="no">04</span><b>Webhook</b><p>The event arrives and its signature is checked.</p></div>
+      <div class="node" role="listitem" style="--i:4"><span class="no">05</span><b>Sync</b><p>The order is marked paid and the CRM is updated.</p></div>
+    </div>
+
+    <div class="tiles">
+      <div class="tile reveal"><h3>REST API development</h3><p>Custom routes with validation, permission checks and clean JSON responses.</p></div>
+      <div class="tile reveal"><h3>Razorpay payments</h3><p>Gateway integration for secure payment processing inside WooCommerce.</p></div>
+      <div class="tile reveal"><h3>Third-party and CRM APIs</h3><p>Connect WordPress to outside services and keep records in step.</p></div>
+      <div class="tile reveal"><h3>Webhooks</h3><p>Receive events, verify them and trigger the right update.</p></div>
+      <div class="tile reveal"><h3>Data sync</h3><p>External data synchronization between WordPress and other systems.</p></div>
+      <div class="tile reveal"><h3>Payment automation</h3><p>Automated payment workflows so teams stop chasing orders by hand.</p></div>
+    </div>
+
+    <p class="eyebrow reveal" style="margin-top:44px">Patterns I use. Pick one, then send a sample request.</p>
+    <div class="lab reveal">
+      <div class="code">
+        <div class="code-top">
+          <div class="tabs" role="tablist" aria-label="Code samples">
+            <button type="button" role="tab" id="tab0" aria-selected="true" data-i="0">REST route</button>
+            <button type="button" role="tab" id="tab1" aria-selected="false" data-i="1">Webhook</button>
+            <button type="button" role="tab" id="tab2" aria-selected="false" data-i="2">CRM call</button>
+          </div>
+          <span id="fname">orders-route.php</span>
+        </div>
+        <pre id="snip" role="tabpanel" tabindex="0" aria-labelledby="tab0"></pre>
+      </div>
+      <div class="req">
+        <div class="req-top"><span class="meth" id="meth">GET</span><code id="path">/wp-json/app/v1/orders/1042</code></div>
+        <button class="send" id="send" type="button">Send request</button>
+        <div class="res" aria-live="polite">
+          <div class="res-top"><span class="pill" id="pill">200 OK</span><span>Sample response</span></div>
+          <pre id="body"></pre>
+        </div>
+      </div>
+    </div>
+    <p class="note">Snippets and responses illustrate the patterns. They are not client code or live data.</p>
+
+    <ol class="checks">
+      <li class="reveal"><b>Validate every input</b><p>Sanitize and check data before it touches the database.</p></li>
+      <li class="reveal"><b>Guard every route</b><p>Permission callbacks decide who can call each endpoint.</p></li>
+      <li class="reveal"><b>Verify every webhook</b><p>Check signatures so only the real provider is trusted.</p></li>
+      <li class="reveal"><b>Plan for failure</b><p>Log errors and retry, so one failed call never loses an order.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="ai">
+  <div class="wrap ai">
+    <div class="reveal">
+      <p class="eyebrow">AI-assisted development</p>
+      <h2>Faster with AI, accountable for every line.</h2>
+      <p class="lead">I use agentic coding tools daily to move quicker on planning, debugging and refactoring. I review everything that ships for security and performance.</p>
+      <div class="tools"><span>Claude Code</span><span>Google Antigravity</span><span>OpenCode</span></div>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span class="n">01</span><b>Plan the feature</b><p>Turn requirements into a clear structure and prompts with the right project context.</p></li>
+      <li class="reveal"><span class="n">02</span><b>Scaffold and build</b><p>Generate plugin, endpoint and query boilerplate, then shape it to the codebase.</p></li>
+      <li class="reveal"><span class="n">03</span><b>Debug and refactor</b><p>Trace bugs faster and clean up older code without losing behavior.</p></li>
+      <li class="reveal"><span class="n">04</span><b>Review before release</b><p>Check sanitization, escaping, nonces and performance before it reaches a client.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Experience</h2>
+      <p>Two Ahmedabad companies, one path: from custom WordPress builds to backend systems.</p>
+    </div>
+    <div class="rows">
+      <article class="job reveal">
+        <div><span class="when">11/2023 – Present</span><h3>WordPress Web Developer</h3><p class="co">Sprybit, Ahmedabad</p></div>
+        <ul>
+          <li>Build custom WordPress sites with scalable backend architecture, themes and plugins.</li>
+          <li>Develop WooCommerce stores with custom checkout and product variations.</li>
+          <li>Integrate Razorpay and third-party APIs for secure payments and automation.</li>
+          <li>Create REST APIs, AJAX filtering and search, reusable modules and admin panels.</li>
+          <li>Optimize speed, database performance and server-side functionality.</li>
+          <li>Use Claude Code, Google Antigravity and OpenCode for scaffolding, debugging and code review.</li>
+        </ul>
+      </article>
+      <article class="job reveal">
+        <div><span class="when">01/2022 – 11/2023</span><h3>WordPress Developer</h3><p class="co">LinkSture Technologies Pvt. Ltd., Ahmedabad</p></div>
+        <ul>
+          <li>Built fully customized WordPress sites with PHP, MySQL, JavaScript, HTML and CSS.</li>
+          <li>Developed themes, plugin customizations and dynamic backends with ACF and custom fields.</li>
+          <li>Customized WooCommerce product pages, cart and checkout, and integrated third-party APIs and payments.</li>
+          <li>Delivered responsive, SEO-friendly sites across industries with designers and project managers.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="edu">
+      <div class="reveal"><span class="when">06/2024</span><h3>MBA, Information Technology</h3><p>NMIMS, Mumbai</p></div>
+      <div class="reveal"><span class="when">05/2022</span><h3>Computer Engineering</h3><p>Marwadi University, Rajkot, Gujarat</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Skills and tools</h2>
+      <p>What I reach for on a typical project.</p>
+    </div>
+    <div class="skills">
+      <div class="group reveal"><h3>Backend</h3><div class="chips"><span>PHP</span><span>MySQL</span><span>WordPress Core</span><span>Custom plugins</span><span>Custom admin panels</span><span>Database optimization</span></div></div>
+      <div class="group reveal"><h3>WordPress</h3><div class="chips"><span>Custom themes</span><span>WooCommerce</span><span>Hooks and filters</span><span>ACF</span><span>Custom post types</span><span>Elementor</span><span>Multi-language</span><span>Migration</span></div></div>
+      <div class="group reveal"><h3>APIs and integrations</h3><div class="chips"><span>REST APIs</span><span>Razorpay</span><span>CRM integrations</span><span>Webhooks</span><span>Data sync</span><span>Payment automation</span></div></div>
+      <div class="group reveal"><h3>Frontend</h3><div class="chips"><span>JavaScript</span><span>jQuery</span><span>AJAX</span><span>Bootstrap</span><span>HTML5</span><span>CSS3</span><span>Responsive design</span></div></div>
+      <div class="group reveal"><h3>Tools</h3><div class="chips"><span>Git / GitHub</span><span>VS Code</span><span>Postman</span><span>phpMyAdmin</span><span>cPanel</span><span>FileZilla</span></div></div>
+      <div class="group reveal"><h3>AI tools</h3><div class="chips"><span>Claude Code</span><span>Google Antigravity</span><span>OpenCode</span><span>Prompt engineering</span><span>AI code review</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow" style="color:inherit;opacity:.65">Contact</p>
+    <h2 style="margin-top:14px">Let's build something solid.</h2>
+    <a class="mail" id="mail" href="mailto:snehabhut19@gmail.com">snehabhut19@gmail.com</a>
+    <div class="meta">
+      <div><b>Phone</b>9714356020</div>
+      <div><b>Location</b>Ahmedabad, Gujarat, India</div>
+      <div><b>Open to</b>Senior WordPress and PHP roles</div>
+    </div>
+    <button class="copy" id="copy" type="button">Copy email address</button>
+    <a class="copy dl" href="resume.pdf" download>Download resume</a>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap"><span>© 2026 Sneha Bhut</span><span>WordPress and PHP developer</span></div>
+</footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
